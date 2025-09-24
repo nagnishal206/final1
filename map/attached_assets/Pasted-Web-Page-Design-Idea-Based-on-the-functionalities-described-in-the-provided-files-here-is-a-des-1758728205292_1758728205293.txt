@@ -1,0 +1,72 @@
+Web Page Design Idea 🗺️
+Based on the functionalities described in the provided files, here is a design concept for a professional web page that is intuitive and user-friendly, similar to Google Maps. The layout is divided into a main content area for the map and a control panel for user interactions.
+
+🎨 Color Scheme
+
+Primary: A deep blue or professional gray (#1A237E or #212121) for accents and headers.
+
+Secondary: A clean, neutral gray (#F5F5F5 or #E0E0E0) for the background and panels.
+
+Accent: A vibrant color like a bright orange or electric blue (#FF5722 or #2196F3) for interactive elements like buttons and highlights.
+
+Text: Dark gray or black (#212121) for readability on light backgrounds, and white on dark backgrounds.
+
+🖥️ Main Page Layout
+
+The page would follow a standard two-column layout: a prominent, expansive map on the left and a collapsible control panel on the right.
+
+Header: A simple header at the top with the system's title, Campus Pathfinding System, and a small icon. This provides a clear brand identity.
+
+Interactive Map Area:
+
+This is the central, largest part of the page.
+
+It displays the campus map loaded from the OSM file.
+
+The map shows Points of Interest (POIs) as pin icons, color-coded by building type (e.g., academic, administration, dormitory).
+
+When a path is calculated, a clear, brightly colored line overlays the map to show the route.
+
+⚙️ Right-Side Control Panel
+
+This panel acts as the command center for the user. It should be clean and organized with distinct sections using dividers and headers.
+
+🎯 Route Planning
+
+This section is at the top, immediately visible for the primary function of the app.
+
+"Start Location" Dropdown: A clean dropdown menu to select a starting point.
+
+"End Location" Dropdown: A second dropdown to select the destination.
+
+"Find Path" Button: A prominent, brightly colored button (e.g., #2196F3) to trigger the pathfinding algorithm.
+
+🧠 Algorithm Selection
+
+A collapsible or expandable section to manage the pathfinding logic.
+
+"Choose Algorithm" Dropdown: A menu listing the supported algorithms (A*, BFS, DFS, etc.).
+
+"Compare Algorithms" Button: A smaller button to initiate a performance comparison.
+
+📊 Performance & Route Information
+
+This section displays the results of a pathfinding query. It updates dynamically after the "Find Path" button is clicked.
+
+Metric Cards: Use large, clear metric cards to display key information:
+
+Distance: "Total Distance: XXX meters"
+
+Time: "Estimated Time: X.X minutes"
+
+Nodes Explored: "Nodes Explored: XXXX"
+
+🤖 AI Campus Assistant
+
+A chat interface to provide a conversational way to get information.
+
+Chat History Area: A scrollable text box that displays the conversation between the user and the Gemini AI assistant.
+
+Chat Input Bar: A text box at the bottom of the section for the user to type questions, with a small icon for a send button.
+
+"Recent Conversations" Expander: A collapsible section that shows a summary of past interactions, organized by question.
